@@ -96,6 +96,7 @@
 \end{center}
 
 %-----------EXPERIENCE-----------
+% Evidence notes are generic on purpose because this repository is public: source type, date and rounded figures only.
 \section{Work Experience}
   \resumeSubHeadingListStart
 
@@ -103,50 +104,75 @@
       {Technical Lead, AI \& Platform}{Nov 2025 -- Present}
       {Farmio}{Singapore (Remote)}
       \resumeItemListStart
-        % Verified delivery: migrated 85K+ historical invoices with reference reconciliation and coordinated a pricing cutover across 5 revenue-facing systems. Brandon-approved conservative one-time planning model: 85,000 invoices * 2 minutes normal handling / 60 * SGD 30/hour = SGD 85,000 finance capacity; 3% exceptions * 10 minutes / 60 * SGD 30/hour = SGD 12,750; total SGD 97,750, rounded down to SGD 95K+. 50% downside: SGD 48,875. This is one-time modeled capacity, not annual or realized cash savings. Source: https://app.notion.com/p/2dc8efbef0d38018a361c4af67dc1206
-        \resumeItem{Automated migration and reference reconciliation for 85K+ historical invoices, preserving billing continuity across 5 revenue-facing systems and representing SGD 95K+ in modeled one-time finance capacity.}
-        % Verified scope: 6-service platform; rollback-safe AWS delivery in staging and production; parallel checks; managed observability; retired manual delivery paths and unused compute. User-approved planning scenario: 16 releases/month * 0.4 workday (3.2 hours) of manual work avoided * 2 engineering touchpoints * 12 months * SGD 47.55 loaded developer-hour = SGD 58,429 annual engineering capacity, rounded down further to SGD 55K+. 50% downside: SGD 29,215. The loaded rate uses MOM's SGD 7,808 median gross monthly software-developer wage plus 17% employer CPF on the 2025 SGD 7,400 monthly wage ceiling. Outage risk is directionally reduced by rollback and observability but is not monetized without Farmio incident probability and severity. Sources: https://app.notion.com/p/2dc8efbef0d38018a361c4af67dc1206 ; https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx ; https://www.cpf.gov.sg/service/article/what-is-the-ordinary-wage-ow-ceiling ; https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay
-        \resumeItem{Automated rollback-safe software releases and monitoring across 6 AWS services, removing 6.4 engineer-hours per release and representing SGD 55K+ in modeled annual engineering capacity at a 16-release/month planning cadence.}
-        % Verified delivery: Invoisus processed 300+ invoice PDFs in under 30 minutes; the connected Farmio export workflow completed a crash-free 514+ PDF bulk run. Management-planning model from the canonical 2026 weekly work-evidence page: SGD 8,160 annual finance capacity + SGD 12,000 support/engineering interruption cost avoided + SGD 15,000 expected late-submission penalty exposure avoided + SGD 518 annual financing cost avoided = SGD 35,678 modeled annual business value, rounded down to SGD 35K+. Source: https://app.notion.com/p/2dc8efbef0d38018a361c4af67dc1206
-        \resumeItem{Built an AI-assisted invoice analysis workflow that processed 300+ PDFs in under 30 minutes and scaled the connected export workflow to 514+ PDFs in a single run, representing SGD 35K+ in modeled annual value across finance capacity, support interruptions, late-submission penalties, and financing costs.}
-        % Verified delivery: reusable tenant authorization, human confirmation, reviewable execution, and recovery controls across 20+ high-risk AI operations. User-approved planning scenario: allocate 0.25 FTE to recurring security review and remediation. Singapore MOM Occupational Wages 2025 reports median gross monthly pay of SGD 10,495 for cyber-risk specialists; conservative employer cost adds only 17% CPF on the 2025 SGD 7,400 monthly wage ceiling, for SGD 11,753/month. Base case: 11,753 * 12 * 25% = SGD 35,259, rounded down to SGD 35K+. 50% downside: SGD 17,630. The delivered controls contribute specifically to SOC 2 logical-access and processing-integrity readiness; they do not establish certification or eliminate broad consulting work. Sources: https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx ; https://www.cpf.gov.sg/service/article/what-is-the-ordinary-wage-ow-ceiling ; https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay
-        \resumeItem{Built access, approval, review, and recovery safeguards across 20+ high-risk AI operations, advancing SOC 2 readiness and representing SGD 35K+ in modeled annual security-review capacity.}
-        % PostHog evidence: queried 2026-08-24 UTC; Production project 103887; $ai_generation; date range 2026-01-01 to 2026-08-24; filterTestAccounts=false. Raw totals: 159,399 generations and 531,859,178 cache-read input tokens. Cost model uses the conservative public 500M lower bound and regular US$5.00/M uncached vs US$0.50/M cached input rates: 500 * (5.00 - 0.50) = US$2,250 gross read-side avoidance; cache writes excluded, so this is not net savings.
-        \resumeItem{Operated AI systems for 24/7 order intake, supplier operations, and on-demand business analysis across 150K+ model generations, using caching to keep 500M+ repeated input tokens 90\% cheaper.}
-        % Production OLAP evidence: queried read-only through Metabase database 2 on 2026-08-24; date range 2025-11-01 inclusive to 2026-08-25 exclusive; Order.deletedAt IS NULL; Order.status <> cancelled. Raw totals: 48,927 orders, 2 active market suppliers, 1,522 distinct customer accounts, and 1,872 distinct stores. Revenue and gross order value are confidential and intentionally excluded. Leadership scope is supported by the canonical 2026 weekly work-evidence page. Source: https://app.notion.com/p/2dc8efbef0d38018a361c4af67dc1206
-        \resumeItem{Lead architecture, production reviews, and cross-functional decisions across 10 operational areas with product, operations, finance, and commercial teams; Farmio's Singapore and Hong Kong platform processed 48K+ customer orders from 1,500+ customer accounts across 1,800+ stores during the role.}
+        % Measured: read-only production totals, 2026-12-14, role start to date, cancelled and deleted orders excluded; AI channels as defined in the company's own reporting. Some AI orders are started by staff who hand the request to AI, so never write "without staff".
+        % Modeled hours: only orders where the customer reaches AI directly, last 12 full months, 2 minutes of manual handling each, 85\% reduction. Planning assumptions; 50\% downside is about 480 hours. Capacity, not cash saved.
+        \resumeItem{Run the AI ordering system that creates 85\% of Farmio's customer orders in Singapore and Hong Kong (57K+ of 67K+ in this role), with standing orders covering nearly all the rest, saving a modeled 900+ staff hours a year.}
+        % Measured: accounting-system readbacks, Aug--Nov 2026, approved by Finance before posting. Not audited accounts; do not write "audited" or "flawless".
+        % Modeled hours: 30 seconds per record, one-time, rounded down. Planning assumption; 50\% downside is about 800 hours.
+        \resumeItem{Automated Finance's move to Xero: 135K+ invoices and credit notes and 58K+ payments posted and reconciled after Finance approval, replacing a modeled 1,600+ hours of manual posting.}
+        % Measured: read-only production totals, 2026-12-14. Share of Singapore invoices still unpaid more than 14 days after the due date: invoices due Oct--Nov 2026 against Jun--Aug 2026 and the same weeks of 2025; both comparisons show a drop of nearly half. The pause went live in late Sep 2026 at the request of Finance and Operations.
+        % Limit: association, not proof of cause. Reminders and some customers' payment terms changed in the same period, so write "then fell", never "cut".
+        \resumeItem{Built automatic order pauses for overdue customers; the share of Singapore invoices 2+ weeks late then fell by nearly half.}
+        % Delivery: repository history and work log, Apr 2026. Modeled one-time finance capacity: 2 minutes per invoice plus 10 minutes on a 3\% exception rate at SGD 30/hour, rounded down; 50\% downside is about SGD 48K. Not cash savings.
+        \resumeItem{Renumbered 85K+ historical invoices into an audit-ready sequence for tax filing without interrupting billing across 5 revenue-facing systems, representing SGD 95K+ in modeled one-time finance capacity.}
+        % Measured: repository delivery benchmark, median push-to-production time, 20--24 Nov against 26--28 Nov 2026, and still at about 1.6 minutes on 1 Dec. Part of the gain came from larger machines.
+        % Modeled money: 16 releases/month, 3.2 hours saved for each of 2 engineers, rounded down; 50\% downside is about SGD 29K. No money is claimed for speed.
+        % Public wage input: Singapore MOM Occupational Wages 2025, software developer median, plus employer CPF on the 2025 wage ceiling, about SGD 48/hour loaded. https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx ; https://www.cpf.gov.sg/service/article/what-is-the-ordinary-wage-ow-ceiling
+        \resumeItem{Automated rollback-safe AWS releases and monitoring across 6 services, cutting time to production from 5.8 to 1.6 minutes and removing 6.4 engineer-hours per release; SGD 55K+ in modeled annual engineering capacity at 16 releases/month.}
+        % Scale: project record, Oct 2026 (project-reported, so "about"); authorship from repository history. Commercial ownership is shared.
+        % Modeled value: finance time, support interruptions, late-submission penalties and financing cost, rounded down. Planning model, not realized revenue or savings.
+        \resumeItem{Built a paid AI product that checks about 6,000 invoices a month for a wholesale distributor, processing 300+ PDFs in under 30 minutes; SGD 35K+ in modeled annual value from finance time, support, and late-penalty risk.}
+        % Reach: staff access list, Nov 2026, and one infrastructure folder per outside company. This is access, not usage, so write "opened to"; do not call the outside companies paying customers. Built on the open-source OpenClaw gateway with Farmio's own MCP business tools.
+        % Modeled value: 0.25 full-time equivalent of security review, MOM 2025 cyber-risk specialist median plus CPF, rounded down; 50\% downside is about SGD 17K. Does not claim SOC 2 certification. https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx
+        \resumeItem{Built Reflex, an AI operations assistant on OpenClaw and MCP, opened to 80+ staff and set up for 3 outside companies, with approval and recovery safeguards on 20+ high-risk actions; SGD 35K+ in modeled annual security-review capacity.}
+        % Measured: delivery record with before and after snapshots, 25 Nov 2026. Delivered Singapore and Hong Kong orders with full product cost for that month to date, from under 1\% to just over 60\%. Not audited profit, and not all orders; no margin is published.
+        \resumeItem{Gave Finance profit by order: the share of a month's orders with complete product costs rose from under 1\% to 60\%+.}
+        % Measured: read-only production totals, 2026-12-14. Complaint records beyond the first on the same order, as a share of all complaint records: Apr to 24 Aug 2026 against 26 Aug to mid-Dec 2026. The fix shipped 25 Aug 2026. The doubled workload is the support team's own report, not a measurement.
+        \resumeItem{Halved repeat complaint records, which support said doubled its workload, by teaching the AI to check for open cases.}
+        % Measured: read-only production totals, same query and dates as the AI ordering bullet, rounded down. Leadership scope: 2026 work log.
+        \resumeItem{Lead architecture, production reviews, and decisions across 10 operational areas with product, operations, finance, and commercial teams, for a platform serving 1,800+ customer accounts and 2,200+ stores.}
       \resumeItemListEnd
 
     \resumeSubheading
       {Senior Software Engineer}{May 2024 -- Oct 2025}
       {Farmio}{Singapore (Remote)}
       \resumeItemListStart
-        % Canonical 2025 work evidence: teaching and standardizing Convex reduced a representative real-time feature from approximately 3 weeks (15 workdays) to 2--3 days; use a 2.5-day midpoint, yielding 12.5 workdays or 100 hours released per feature at 8 hours/day. Management-planning cadence: 2 comparable real-time features/month across the team, or 24/year. Singapore MOM Occupational Wages 2025 reports a median gross monthly wage of SGD 7,808 for software developers. Conservative employer cost adds only 17% employer CPF on the 2025 SGD 7,400 monthly Ordinary Wage ceiling: 7,808 + (7,400 * 17%) = SGD 9,066/month; 9,066 * 12 / (44 * 52) = SGD 47.55/hour. Annual modeled capacity: 100 hours * 24 features * 47.55 = SGD 114,120, rounded down to SGD 110K+. This is a management-planning capacity model, not realized cash savings. Sources: https://app.notion.com/p/2af8efbef0d380a3bbe9f9622a0288ad ; https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx ; https://www.cpf.gov.sg/service/article/what-is-the-ordinary-wage-ow-ceiling ; https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay
-        \resumeItem{Led team adoption of a shared real-time development standard by mentoring engineers, cutting representative implementation from 3 weeks to 2--3 days and representing SGD 110K+ in modeled annual engineering capacity.}
-        % Canonical 2025 work evidence records approximately 20--30% fewer launch coordination cycles and approximately 50% fewer critical launch issues while preparing 10 operational domains for Hong Kong entry. The associated 20K--40K remediation estimate is omitted until its currency and model inputs are confirmed. Source: https://app.notion.com/p/2af8efbef0d380a3bbe9f9622a0288ad
-        \resumeItem{Led preparation of 10 operational areas for Farmio's Hong Kong launch, associated with an estimated 20--30\% fewer coordination cycles and approximately 50\% fewer critical launch issues.}
-        % Canonical evidence: 3--4 production incidents/month before modernization and zero over subsequent observed months; response time fell from 2--3 seconds to under 1 second; delivery accelerated 2--3x. Brandon-approved conservative annual incident-response planning model: 3.5 incidents/month * 12 months * 8 hours * 2 engineers * SGD 47.55 loaded developer-hour = SGD 31,954, rounded down to SGD 30K+. 50% downside: SGD 15,977. The annual cadence, 8-hour duration, and 2-engineer response are planning assumptions rather than observed annual savings. Sources: https://app.notion.com/p/2af8efbef0d380a3bbe9f9622a0288ad ; https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx ; https://www.cpf.gov.sg/service/article/what-is-the-ordinary-wage-ow-ceiling ; https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay
-        \resumeItem{Rebuilt the WhatsApp AI system, reducing production incidents from 3--4 per month to zero over subsequent months and response time from 2--3 seconds to under 1 second; the recovered workload represents SGD 30K+ in modeled annual engineering capacity.}
-        % Canonical 2025 work evidence records 25--50% faster screen implementation and 60--70% less custom CSS after the design-system migration. Separate repository evidence supports 30+ reusable components and consolidation of two duplicate pre-release runs into one. Source: https://app.notion.com/p/2af8efbef0d380a3bbe9f9622a0288ad
-        \resumeItem{Standardized 30+ reusable interface components, cutting new-screen delivery time by 25--50\% and custom CSS work by 60--70\%; separately consolidated 2 duplicate pre-release runs into 1 per change to reduce cloud waste.}
+        % Delivery time: 2025 work log (3 weeks to a 2.5-day midpoint, 100 hours per feature). Modeled at 24 comparable features a year, rounded down; 50\% downside is about SGD 57K. Planning capacity, not cash savings.
+        % Verified 2026-12-14: Slack advocacy Aug 2025; 3 new apps on Convex by 22 Sep 2025 (one co-built). No timed before/after exists, so no saving is claimed.
+        \resumeItem{Championed Convex for real-time apps and coached a teammate in using it; it became the base for 3 new products within 3 months.}
+        % Measured: read-only production totals, 2026-12-14, cancelled and deleted orders excluded; first three months of the role against the last three. Orders typed by hand in the portal fell from half to just over 1\%, AI orders rose from half to over three quarters, and monthly orders rose almost 90\%. Standing orders, built by a colleague, cover the rest, so the bullet credits them separately.
+        \resumeItem{Scaled AI ordering from 50\% to 77\% of customer orders while monthly volume grew over 80\%; with a colleague's standing-order feature, orders typed by hand fell from 50\% to about 1\%.}
+        % Verified 2026-12-14: readiness list dated 21 Oct 2025 covering 10+ areas; first Hong Kong order came later, so no launch-outcome numbers are claimed.
+        \resumeItem{Mapped 10+ areas that had to change for Farmio's Hong Kong launch, from tax and currency to payments and delivery.}
+        % Verified 2026-12-14: Oct 2025 repository history (browser automation replaced by a direct connection; AI layer rebuild, net 2,500+ lines removed). Earlier incident and latency figures were unsupported and dropped.
+        \resumeItem{Moved WhatsApp ordering off fragile browser automation and rebuilt its AI layer, removing 2,500+ lines of code.}
+        % Measured: read-only production totals, 2026-12-14. Share of recorded customer bank transfers posted through the bulk import: none before the Oct 2024 launch, over 90\% across Jan--Sep 2025. Authorship: repository history, Aug--Oct 2024, with a reviewer's merges. Receipts already collected, so do not write "collected".
+        \resumeItem{Built a bulk bank-payment import for Finance, reaching 90\%+ of customer bank transfers within its first year.}
+        % User-reported: operations team's own record, Apr 2025, in daily use that month; not a controlled measurement. A colleague wrote the first version, so write "Co-built".
+        \resumeItem{Co-built automated warehouse packing notes, cutting the logistics team's daily preparation from 30--40 minutes to about 5.}
+        % Verified 2026-12-14: library started Aug 2024 (79 of 101 initial files by Brandon), shadcn-based; about 66% of supplier-portal screen files used it by 1 Nov 2025.
+        \resumeItem{Created Farmio's shared React and Tailwind component library (60+ components), used in two-thirds of supplier portal screens within 14 months.}
       \resumeItemListEnd
 
     \resumeSubheading
       {Software Engineer \textbar{} Full-Stack \& AI Systems}{Jul 2023 -- May 2024}
       {Farmio}{Singapore (Remote)}
       \resumeItemListStart
+        % Carried over from the approved live CV. Continuous-coverage equivalent: 8,760 hours a year / 2,288 hours per full-time schedule = 3.8; the base-pay figure implies about SGD 3.3K a month per schedule. Not headcount removed.
         \resumeItem{Built Farmio's first OpenAI-powered WhatsApp order-intake workflow, providing 24/7 availability; equivalent continuous human coverage would require 3.8 full-time schedules and SGD 152K in annual base pay.}
-        % Production OLAP evidence: queried read-only through Metabase database 2 on 2026-08-24; date range 2023-07-01 inclusive to 2024-06-01 exclusive; Order.deletedAt IS NULL; Order.status <> cancelled; Order.channel = whatsapp_powered_by_ai. Raw totals: 2,754 orders, 269 distinct customer accounts, and 273 distinct stores. Weekly evidence records the delivered WhatsApp onboarding, retailer payment-method, and MSRP pricing controls. Sources: https://app.notion.com/p/337e19eb8372438695d36266fa96b6b4 ; https://app.notion.com/p/72e8267916ee4c6fb5958a7c9186dff1
-        \resumeItem{Expanded AI-assisted ordering with onboarding, payment, and pricing controls, supporting 2,700+ customer orders from 260+ customer accounts across 270+ stores during the role.}
-        % Verified 2023 task PRO-576 documents shared authentication across 3 portals and a high-priority flaw in which a supplier session could enter the admin portal and view or modify 4 explicitly named areas: orders, categories, invoices, and payments. The fix added portal-specific token-type validation. Source: https://app.notion.com/p/a98da75d11d4453a931aafa88e245628
-        \resumeItem{Secured 3 portals by closing a high-priority authorization flaw that let supplier sessions view or change 4 sensitive admin areas---orders, categories, invoices, and payments.}
+        % Measured: read-only production totals, rounded down, cancelled and deleted orders excluded; first AI orders in Feb 2024, and over half of monthly orders in each of Mar, Apr and May 2024. Controls: weekly delivery log.
+        \resumeItem{Expanded AI-assisted ordering with onboarding, payment, and pricing controls, reaching over half of monthly customer orders within 3 months of going live: 2,700+ orders from 260+ customer accounts during the role.}
+        % Task record, Oct 2023. Brandon found, reproduced and reviewed the flaw; a colleague wrote the linked fix, so never claim sole authorship.
+        \resumeItem{Found and helped close a high-priority authorization flaw across 3 portals that let supplier sessions view or change 4 sensitive admin areas---orders, categories, invoices, and payments.}
       \resumeItemListEnd
 
     \resumeSubheading
       {Full-Stack Engineer, Research \& Development}{Aug 2021 -- Aug 2023}
       {Bina Nusantara University}{Jakarta}
       \resumeItemListStart
+        % Carried over from the approved live CV; no newer evidence was found or added.
         \resumeItem{Scaled university platforms to 500 concurrent and 2,500 average daily users while cutting deployment time by up to 70\% and server response time by up to 5 seconds.}
+        % Carried over from the approved live CV; no newer evidence was found or added.
         \resumeItem{Built operational workflows used across 20 laboratories by 300 users, improving internal efficiency by up to 25\%.}
       \resumeItemListEnd
 
@@ -154,20 +180,18 @@
       {Full Stack Engineer}{Sep 2021 -- Jul 2022}
       {Bina Nusantara University}{Jakarta}
       \resumeItemListStart
-        \resumeItem{Built a thesis-administration platform for up to 500 users, cutting approval processing time by 30\%; added PHPUnit coverage that reduced post-release issues by 40\%.}
+        % Carried over from the approved live CV; no newer evidence was found or added.
+        \resumeItem{Built a thesis platform for up to 500 users, cutting approval time by 30\%; PHPUnit tests reduced post-release issues by 40\%.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
 
 %-----------OPEN SOURCE-----------
-% Verified 2026-12-07 via GitHub search (merged PRs authored outside brandon-julio-t and Farmio-io): 38 total across 12 repositories.
-% openclaw/openclaw 17; Effect-TS/effect 6; pingdotgg/t3code 4; openclaw/wacli 2; pkgxdev/pantry 2; PostHog/posthog 1 (2026-04-29, earliest);
-% PostHog/posthog-js 1; visgl/deck.gl 1; jdx/pitchfork 1; anomalyco/opencode 1; dependabot/proxy 1; ibelick/motion-primitives 1.
-% 22 more PRs open on 2026-12-07 (60 authored in total). Stars 2026-12-07: openclaw 395K, t3code 91K, posthog 41K, effect 17K.
+% Public GitHub search and profile, 2026-12-14, rounded down: contributions include merged pull requests plus reports and tests that led to upstream fixes. Repository stars read the same day.
 \section{Open Source}
   \resumeSubHeadingListStart
     \resumeProjectHeading
-      {\textbf{Open-Source Contributor} $|$ \emph{\href{https://github.com/brandon-julio-t}{github.com/brandon-julio-t}, 60+ contributions across 20+ projects}}{Apr 2026 -- Present}
+      {\textbf{Open-Source Contributor} $|$ \emph{\href{https://github.com/brandon-julio-t}{github.com/brandon-julio-t}, 90+ contributions across 20+ projects}}{Apr 2026 -- Present}
       \resumeItemListStart
         \resumeItem{\textbf{OpenClaw} (395K+ GitHub stars): merged fixes covering dropped webhook deliveries during crash-loop recovery, credential exposure in MCP inspection, and lost conversation history during tool continuations.}
         \resumeItem{\textbf{Effect, T3 Code, PostHog, deck.gl, and others}: merged fixes, including durable workflow redelivery and database connection retries in Effect, chat streaming in T3 Code, and AI usage tracking in PostHog.}
@@ -175,7 +199,7 @@
   \resumeSubHeadingListEnd
 
 %-----------TECHNICAL SKILLS-----------
-% Verified 2026-12-14 from Farmio's monorepo package.json files (effect x27, react x8, tailwindcss, shadcn, next x5, drizzle-orm x5, ai SDK, posthog, expo/react-native) plus aws/opentofu and the 2025 Convex standard above.
+% Checked 2026-12-14 against the dependencies and infrastructure code of the products above.
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
@@ -183,12 +207,5 @@
      \textbf{AI}{: LLM agents, OpenClaw, MCP, AI SDK, OpenAI, Anthropic} \quad \textbf{Cloud}{: AWS, OpenTofu, GitHub Actions, PostHog}
     }}
  \end{itemize}
-
-%-----------EDUCATION-----------
-\section{Education}
-  \resumeSubHeadingListStart
-    \resumeProjectHeading
-      {\textbf{BINUS University} $|$ \emph{Bachelor of Computer Science in Information Systems, Jakarta}}{2019 -- 2023}
-  \resumeSubHeadingListEnd
 
 \end{document}
