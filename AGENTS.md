@@ -21,7 +21,7 @@ Act as Brandon's business manager, not merely a copy editor. Make deliberate cho
 2. After Brandon approves an updated CV, treat its verified claims and evidence as the factual source of truth. The one-page CV is intentionally distilled; LinkedIn and the website may expand those facts with additional approved context and achievements rather than copying the CV word for word. Never let older profile copy overwrite newer CV evidence.
 3. Keep achievements under the role and date range in which they happened. Never move evidence into a more senior role merely because it sounds stronger there.
 4. Edit `src/cv.latest.tex`, build the PDF locally, and inspect the rendered result visually.
-5. Keep changes local. Do not commit, push, publish, or update LinkedIn/the website unless Brandon explicitly asks.
+5. Once the PDF builds and passes the layout checks, commit and push the source and `dist/` PDF without asking (Brandon, 15 Dec 2026: "can just auto push no need ask me"). Updating LinkedIn or the website still waits for Brandon's ask. Build the PDF on Brandon's Mac (`mise run dist`). Builds on the arm64 Linux devbox, whether TeX Live pdfLaTeX, XeLaTeX or Tectonic, push the Skills section onto a second page (checked 15 Dec 2026), so never commit a PDF built there.
 6. After changes, run a reviewer pass and resolve findings until the reviewer reports no findings.
 
 ## Writing priorities
