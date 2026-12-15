@@ -1,10 +1,11 @@
 [tools]
-tinytex = "latest"
+# Tectonic ships builds for macOS and Linux on both x86_64 and arm64; TinyTeX had no arm64 Linux build.
+"github:tectonic-typesetting/tectonic" = { version = "0.17.0", version_prefix = "tectonic@" }
 watchexec = "latest"
 
 [tasks]
 dev = "mise watch dist -w ./src"
-build = "latexmk -pdf -outdir=out src/cv.latest.tex"
+build = "mkdir -p out && tectonic -o out src/cv.latest.tex"
 dist = { depends = [
     "build",
 ], run = "mkdir -p dist && cp out/cv.latest.pdf dist/Brandon_Julio_Thenaro_CV.pdf" }

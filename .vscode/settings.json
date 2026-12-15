@@ -5,23 +5,27 @@
   "latex-workshop.latex.clean.subfolder.enabled": true,
   "latex-workshop.latex.tools": [
     {
-      "name": "latexmk",
-      "command": "latexmk",
+      "name": "tectonic",
+      "command": "mise",
       "args": [
-        "-synctex=1",
-        "-interaction=nonstopmode",
-        "-file-line-error",
-        "-pdf",
-        "-outdir=%OUTDIR%",
-        "%DOC%"
+        "exec",
+        "--",
+        "tectonic",
+        "--synctex",
+        "--keep-logs",
+        "-o",
+        "%OUTDIR%",
+        "%DOC%.tex"
       ],
       "env": {}
     }
   ],
   "latex-workshop.latex.recipes": [
     {
-      "name": "latexmk 🔃",
-      "tools": ["latexmk"]
+      "name": "tectonic",
+      "tools": [
+        "tectonic"
+      ]
     }
   ]
 }
