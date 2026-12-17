@@ -96,6 +96,9 @@
     \href{https://github.com/brandon-julio-t}{github.com/brandon-julio-t}
 \end{center}
 
+% Positioning (17 Dec 2026): end-to-end ownership first. Title stays "Technical Lead, AI & Platform".
+\noindent\small{Technical lead who owns engineering end to end for a food-supply platform in Singapore and Hong Kong, from product and full-stack apps to AI, AWS infrastructure, CI/CD and production.}
+
 %-----------EXPERIENCE-----------
 % Evidence notes are generic on purpose because this repository is public: source type, date and rounded figures only.
 \section{Work Experience}
@@ -105,6 +108,13 @@
       {Technical Lead, AI \& Platform}{Nov 2025 -- Present}
       {Farmio}{Singapore (Remote)}
       \resumeItemListStart
+        % Measured: read-only production totals, same query and dates as the AI ordering bullet, rounded down. Leadership scope: 2026 work log.
+        % Modeled: 95 initiatives with a recorded cross-team decision in 26 weeks of the 2026 work log = 190 a year x 2.5 hours = 475 hours x SGD 78/hour = about SGD 37K, rounded down to SGD 35K+. 50\% downside: about SGD 18K. The count is documented; the 2.5 hours is a planning assumption.
+        \resumeItem{Own engineering end to end: architecture, production reviews, and decisions across 10 areas with product, operations, finance, and commercial teams, serving 1,800+ customer accounts and 2,200+ stores; SGD~35K+ a year in modeled architecture capacity.}
+        % Measured: AWS deployment records, 9 Aug--14 Dec 2026: 2,609 successful production releases, and 44 failed ones rolled back automatically. Before: median 9.1 minutes from push to live over 984 releases, Mar--Aug 2026. After: median about 1.6 minutes, late Nov--1 Dec 2026. Part of the gain came from larger machines.
+        % Modeled: at most one waited-on release per weekday office hour (596 such hours in 128 days = 1,700 a year) x 7.5 minutes saved = 214 hours, plus 125 failed releases a year x 30 minutes of recovery avoided = 63 hours; 277 hours x SGD 47.55 = about SGD 13.1K, rounded down to SGD 13K+. 50\% downside: about SGD 6.5K. One waiter per hour and 30 minutes are planning assumptions.
+        % Retired: 16 releases a month and 6.4 engineer-hours a release. Releases were already scripted before this work, so nobody spent that time, and the real rate is about 600 a month.
+        \resumeItem{Built rollback-safe AWS delivery and monitoring across 6 services: 2,600+ production releases since August 2026, with push-to-production time cut from 9 to 1.6 minutes; SGD~13K+ a year in modeled engineering time.}
         % Measured: read-only production totals, 2026-12-14, role start to date, cancelled and deleted orders excluded; AI channels as defined in the company's own reporting. Some AI orders are started by staff who hand the request to AI, so never write "without staff".
         % Modeled: about 34,200 orders where the customer reached AI directly, Dec 2025--Nov 2026 (read-only production totals) x 2 minutes of typing x 85\% reduction = 970 hours x SGD 30/hour = about SGD 29K; stated as SGD 25K+. 50\% downside: about SGD 14K. The 2 minutes and 85\% are planning assumptions. Capacity, not cash saved. Covers one year only, so it does not repeat the earlier roles' values.
         % Rates used throughout: staff SGD 30/hour (2025 Singapore median wage with employer CPF, SGD 5,775 a month over 2,288 hours a year); developer SGD 47.55/hour and architect SGD 78/hour (Singapore MOM Occupational Wages 2025, Table 4, all industries: medians SGD 7,808 and SGD 13,614 a month, plus CPF). https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx
@@ -121,10 +131,6 @@
         % Measured: read-only production totals, 2026-12-14: 106K invoices created before the April 2026 change carry both an old and a new number, 91K of them not void.
         % Modeled, one-time: 91K x 2 minutes to renumber, reissue and refile + 3\% exceptions x 10 minutes = about 3,500 hours x SGD 30 = about SGD 105K, rounded down to SGD 100K+. 50\% downside: about SGD 52K. Approved planning assumptions. It prices equivalent manual work; Finance would not have hired for it.
         \resumeItem{Renumbered 90K+ historical invoices into an audit-ready sequence for tax filing without interrupting billing across 5 revenue-facing systems, equal to a modeled SGD~100K+ of one-time manual finance work.}
-        % Measured: AWS deployment records, 9 Aug--14 Dec 2026: 2,609 successful production releases, and 44 failed ones rolled back automatically. Before: median 9.1 minutes from push to live over 984 releases, Mar--Aug 2026. After: median about 1.6 minutes, late Nov--1 Dec 2026. Part of the gain came from larger machines.
-        % Modeled: at most one waited-on release per weekday office hour (596 such hours in 128 days = 1,700 a year) x 7.5 minutes saved = 214 hours, plus 125 failed releases a year x 30 minutes of recovery avoided = 63 hours; 277 hours x SGD 47.55 = about SGD 13.1K, rounded down to SGD 13K+. 50\% downside: about SGD 6.5K. One waiter per hour and 30 minutes are planning assumptions.
-        % Retired: 16 releases a month and 6.4 engineer-hours a release. Releases were already scripted before this work, so nobody spent that time, and the real rate is about 600 a month.
-        \resumeItem{Built rollback-safe AWS delivery and monitoring across 6 services: 2,600+ production releases since August 2026, with push-to-production time cut from 9 to 1.6 minutes; SGD~13K+ a year in modeled engineering time.}
         % Scale: project record, Oct 2026 (project-reported, so about 6,000 a month); 81K files had been processed by Nov 2026. Authorship: repository history. Commercial ownership is shared.
         % Modeled, value to the customer: 8 staff-hours a day (company business review, Feb 2026; self-reported, not a time study; equals about 1.8 minutes an invoice) x 22 days x 12 = 2,112 hours x about SGD 12.5/hour (Hong Kong clerical median HK\$72.4, May--June 2025, plus 5\% pension, at 0.165) = about SGD 26K, rounded down to SGD 25K+. 50\% downside: about SGD 13K. https://www.info.gov.hk/gia/general/202603/23/P2026032300370.htm
         % Retired: the earlier SGD 35K figure came from a different fix (bulk PDF export) and used unsupported penalty and incident counts. Farmio's revenue from the product is confidential and not stated.
@@ -141,9 +147,6 @@
         % Measured: read-only production totals, 2026-12-14. Complaint records beyond the first on the same order, as a share of all complaint records: Apr to 24 Aug 2026 against 26 Aug to mid-Dec 2026. The fix shipped 25 Aug 2026. The doubled workload is the support team's own report, not a measurement.
         % Modeled: records per affected order fell from 2.16 to 1.35, on about 2,900 affected orders a year = about 2,340 fewer records x 10 minutes x SGD 30/hour = about SGD 11.7K, rounded down to SGD 10K+. 50\% downside: about SGD 5.8K. The 10 minutes is the work log's handling assumption.
         \resumeItem{Halved repeat complaint records by teaching the AI to check for open cases first; SGD~10K+ a year in modeled support time.}
-        % Measured: read-only production totals, same query and dates as the AI ordering bullet, rounded down. Leadership scope: 2026 work log.
-        % Modeled: 95 initiatives with a recorded cross-team decision in 26 weeks of the 2026 work log = 190 a year x 2.5 hours = 475 hours x SGD 78/hour = about SGD 37K, rounded down to SGD 35K+. 50\% downside: about SGD 18K. The count is documented; the 2.5 hours is a planning assumption.
-        \resumeItem{Lead architecture, production reviews, and decisions across 10 areas with product, operations, finance, and commercial teams, for a platform serving 1,800+ customer accounts and 2,200+ stores; SGD~35K+ in modeled annual architecture capacity.}
       \resumeItemListEnd
 
     \resumeSubheading
